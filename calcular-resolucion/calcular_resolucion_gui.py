@@ -2,7 +2,7 @@ import re
 import tkinter as tk
 
 
-def calcular_resolucion(reduccion=0.75):test
+def calcular_resolucion(reduccion=0.75):
     # Obtiene el texto del campo de entrada global, elimina espacios y pasa a minúsculas
     entrada_texto = entrada.get().strip().lower()
     # Si el campo está vacío, usa una resolución por defecto
